@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>修学旅行スライド</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#222;--gray:#6b7480;--line:#dfe7ec;--g1:#C9B8F7;--g2:#A8E6EF;--navy:#1F3A8A}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+header{background:var(--navy);color:#fff;padding:40px max(5vw,18px) 34px;position:relative}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,var(--g1),var(--g2))}
+h1{margin:0;font-size:clamp(28px,5vw,42px);font-weight:900;line-height:1.2}
+header p{margin:8px 0 0;color:#dde6ff;font-size:16px}
+main{max-width:960px;margin:0 auto;padding:28px max(5vw,18px) 60px}
+h2{font-size:22px;margin:28px 0 12px;display:inline-block;padding:2px 14px;background:linear-gradient(90deg,var(--g1),var(--g2));border-radius:4px}
+.list{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+a.card{display:block;text-decoration:none;color:inherit;border:2px solid var(--line);border-radius:16px;padding:18px 20px;min-height:44px;transition:border-color .2s,transform .2s}
+a.card:hover,a.card:focus-visible{border-color:#4FC3D9;transform:translateY(-2px);outline:none}
+.card b{display:block;font-size:20px;font-weight:900}
+.card span{display:block;font-size:15px;color:var(--gray);margin-top:4px}
+footer{color:var(--gray);font-size:14px;text-align:center;padding-bottom:30px}
+@media (prefers-reduced-motion:reduce){a.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>修学旅行スライド</h1>
+  <p>修学旅行の説明スライドです。クリック（タップ）で次へ進みます。</p>
+</header>
+<main>
+  <h2>2学年　修学旅行</h2>
+  <div class="list">
+    <a class="card" href="yugata-plan/">
+      <b>2日目・3日目の夕方、こんな楽しみ方ができます</b>
+      <span>美ら海水族館・海洋博公園　追加情報</span>
+    </a>
+  </div>
+</main>
+<footer>スライドは予定に合わせて更新することがあります</footer>
+</body>
+</html>
