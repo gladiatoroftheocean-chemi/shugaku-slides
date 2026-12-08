@@ -19,6 +19,10 @@ h2 mark{background:linear-gradient(transparent 62%,#ffd35c 62%);color:inherit;pa
 .dark h2{color:#fff}
 p,li{font-size:40px;line-height:1.5;font-weight:700}
 .small{font-size:30px;font-weight:700}
+.maru{position:absolute;left:-7px;top:-9px;width:calc(100% + 14px);height:calc(100% + 18px);overflow:visible;pointer-events:none;z-index:2}
+.maru[data-s]{opacity:1;transform:none}
+.maru path{fill:none;stroke:#ff3b30;stroke-width:9;stroke-linecap:round;stroke-dasharray:100 100;stroke-dashoffset:101;opacity:0;transition:stroke-dashoffset .7s ease,opacity .01s linear .7s}
+.maru.on path{stroke-dashoffset:0;opacity:1;transition:stroke-dashoffset .7s ease,opacity .01s}
 /* clicks */
 [data-s]{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 [data-s].on{opacity:1;transform:none}
@@ -203,12 +207,13 @@ ul.pts.five{margin-top:10px}ul.pts.five li{font-size:36px;padding:12px 28px;marg
   <canvas id="cvE" width="520" height="430" style="position:absolute;right:46px;top:170px;width:480px;height:396px;border-radius:30px;box-shadow:0 8px 0 rgba(11,58,92,.2)"></canvas>
 </section>
 
-<section class="slide dark" data-notes="どうしても、というなら、こんなこともできます。ジャングリアのあと、美ら海水族館に入ることもできます。">
-  <h2>どうしても、というなら…</h2>
-  <div style="margin-top:40px;text-align:center">
-    <div data-s="1" style="font-size:110px;letter-spacing:30px"><span class="walker">🦕</span><span style="color:var(--sun)">▶</span><span class="walker" style="animation-delay:.3s">🐋</span></div>
-    <p data-s="2" class="big" style="margin-top:20px;font-size:62px;line-height:1.35">こんなことが<span style="color:#ffd35c">できます</span></p>
-    <p data-s="3" style="margin-top:14px;font-size:50px">ジャングリアのあと、<br>美ら海水族館に入る</p>
+<section class="slide dark" data-notes="どうしても行きたい、というなら、こんなこともできます。ジャングリアのあと、美ら海水族館に入ることもできます。ただし、無理には、おすすめしません。">
+  <h2><span style="font-size:76px;color:#ffd35c;border-bottom:10px solid #ff3b30">どうしても</span>行きたい、というなら…</h2>
+  <div style="margin-top:14px;text-align:center">
+    <div data-s="1" style="font-size:84px;letter-spacing:30px"><span class="walker">🦕</span><span style="color:var(--sun)">▶</span><span class="walker" style="animation-delay:.3s">🐋</span></div>
+    <p data-s="2" class="big" style="margin-top:6px;font-size:52px;line-height:1.35">こんなことが<span style="color:#ffd35c">できます</span></p>
+    <p data-s="3" style="margin-top:6px;font-size:46px;line-height:1.4">ジャングリアのあと、<br>美ら海水族館に入る</p>
+    <p data-s="4" style="display:inline-block;margin-top:18px;background:#fff;color:#d92d20;border:7px solid #ff3b30;border-radius:22px;padding:6px 36px;font-size:50px;font-weight:900">⚠ 無理には、おすすめしません</p>
   </div>
 </section>
 
@@ -232,7 +237,7 @@ ul.pts.five{margin-top:10px}ul.pts.five li{font-size:36px;padding:12px 28px;marg
   </ul>
 </section>
 
-<section class="slide" data-notes="2日目のコースが変わる班、ありますか？ 2日目に、美ら海でゆっくりできるなら、見学地を1か所ふやせます。または、その前の見学地を、ゆっくり、あわてずに回れます。タクシー班は、コースを変えてもかまいません。また、3日目に水族館が見られるなら、2日目のコースで、ほかの見学地に行けるかもしれません。">
+<section class="slide" data-notes="2日目のコースが変わる班、ありますか？ 2日目に、美ら海でゆっくりできるなら、見学地を1か所ふやせます。または、その前の見学地を、ゆっくり、あわてずに回れます。タクシー班は、コースを変えてもかまいません。また、3日目に、イルカショーやウミガメ館、水族館が見られるなら、2日目のコースで、ほかの見学地に行けるかもしれません。">
   <h2>2日目の<mark>コース</mark>が変わる班、ある？</h2>
   <div class="chg" style="margin-top:18px">
     <div class="card" data-s="1"><div class="pill sun" style="font-size:28px">2日目</div><h3 style="margin-top:6px">美ら海で、ゆっくり<br>過ごせるなら</h3></div>
@@ -240,7 +245,7 @@ ul.pts.five{margin-top:10px}ul.pts.five li{font-size:36px;padding:12px 28px;marg
     <div class="card" data-s="2"><p style="font-size:34px">見学地を<b style="color:var(--sun)">1か所ふやせる</b><br>または、その前の見学地を<br>ゆっくり、あわてずに</p></div>
   </div>
   <div class="chg" style="margin-top:14px">
-    <div class="card" data-s="3"><div class="pill sun" style="font-size:28px;background:var(--sea)">3日目</div><h3 style="margin-top:6px">水族館が見られるなら</h3></div>
+    <div class="card" data-s="3"><div class="pill sun" style="font-size:28px;background:var(--sea)">3日目</div><h3 style="margin-top:6px;font-size:32px;line-height:1.35">イルカショーやウミガメ館、<br>水族館が見られるなら</h3></div>
     <div class="ar2" data-s="4">▶</div>
     <div class="card" data-s="4"><p style="font-size:34px">2日目のコースで、<br>ほかの見学地にも<br>行けるかも</p></div>
   </div>
@@ -268,7 +273,7 @@ ul.pts.five{margin-top:10px}ul.pts.five li{font-size:36px;padding:12px 28px;marg
   </div>
   <p data-s="3" style="margin-top:10px;text-align:center;font-size:40px;font-weight:900;color:var(--sun)">ここで分かれ道　▼</p>
   <div class="row" style="margin-top:6px">
-    <div class="card" data-s="3" style="flex:1;text-align:center;padding:16px"><div style="font-size:40px" class="bus">🚌</div><h3 style="font-size:34px">① バスで帰る</h3><p style="font-size:30px"><b style="color:var(--sun)">17:10</b>までに駐車場<br><span class="tag" style="margin-top:6px">🚌 バスの時刻は決まり</span></p></div>
+    <div class="card" data-s="3" style="flex:1;text-align:center;padding:16px"><div style="font-size:40px" class="bus">🚌</div><h3 style="font-size:34px">① バスで帰る</h3><p style="font-size:30px"><b style="color:var(--sun)">17:10</b>までに駐車場<br><span class="tag" style="margin-top:6px">🚌 バスの時刻は決まり</span><br><span style="font-size:24px">ホテルには17:20着</span></p></div>
     <div class="card" data-s="4" style="flex:1;text-align:center;padding:16px"><div style="font-size:40px" class="walker">🚶</div><h3 style="font-size:34px">② もう少しゆっくりして<br>歩いて帰る</h3><p style="font-size:30px"><b style="color:var(--sun)">18:10</b>ホテル</p></div>
   </div>
 </section>
@@ -282,27 +287,47 @@ ul.pts.five{margin-top:10px}ul.pts.five li{font-size:36px;padding:12px 28px;marg
   </div>
 </section>
 
-<section class="slide dark" data-notes="まとめの3、特殊なコースです。ジャングリアのあと、フクギ並木とエメラルドビーチの散策が、足早になってもいいなら、美ら海水族館を、17時30分ごろまで見学します。徒歩で公園の中を通って、18時10分に到着します。時間は、あくまで例です。16時45分までに入館します。">
+<section class="slide dark" data-notes="まとめの3、特殊なコースです。どうしても水族館を見たい人だけです。無理には、おすすめしません。ジャングリアのあと、フクギ並木とエメラルドビーチの散策が、足早になってもいいなら、美ら海水族館を、17時30分ごろまで見学します。徒歩で公園の中を通って、18時10分に到着します。時間は、あくまで例です。16時45分までに入館します。">
   <h2>まとめ③　特殊なコース<span style="font-size:27px;color:#ffd35c">　⏰時間はあくまで例です</span></h2>
-  <p data-s="1" style="font-size:36px;margin-top:4px">フクギ並木・エメラルドビーチ散策は、足早になってもいいなら…</p>
-  <div class="flow" style="margin-top:20px">
+  <p data-s="1" style="font-size:36px;margin-top:4px;line-height:1.45"><b style="font-size:46px;color:#ffd35c;border-bottom:8px solid #ff3b30">どうしても</b>水族館を見たい人だけ。<br><span style="font-size:30px">フクギ並木・エメラルドビーチ散策は、足早になります</span></p>
+  <div class="flow" style="margin-top:14px">
     <div class="node" data-s="2"><span class="ico">🦕</span><b>ジャングリア</b><span>のあと</span></div>
     <div class="arr" data-s="3">▶</div>
     <div class="node hot" data-s="3"><span class="ico">🐋</span><b style="font-size:34px">美ら海水族館</b><span>17:30ごろまで見学<br>（16:45までに入館）</span></div>
     <div class="arr" data-s="4">▶</div>
     <div class="node" data-s="4"><span class="ico">🚶</span><b style="font-size:30px">徒歩で公園内を通る</b><span><b style="color:var(--sun);font-size:44px">18:10</b>　ホテル着</span></div>
   </div>
+  <p data-s="5" style="margin-top:22px;text-align:center"><span style="display:inline-block;background:#fff;color:#d92d20;border:7px solid #ff3b30;border-radius:22px;padding:4px 36px;font-size:46px;font-weight:900">⚠ 無理には、おすすめしません</span></p>
 </section>
 
 <section class="slide dark" data-notes="公園の中には、ほかにも楽しめる場所があります。オキちゃん劇場のイルカショーは、17時からです。ウミガメ館と、マナティ館は、17時30分までです。美ら海水族館は、17時30分が最終入館です。熱帯ドリームセンターも、17時30分までです。そして、サンセットは、17時57分ごろです。">
   <h2>🌴 夕方の公園、こんな場所があります</h2>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px">
-    <div class="node" data-s="1"><span class="ico">🐬</span><b>オキちゃん劇場<br>イルカショー</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:00〜</span></div>
-<div class="node" data-s="2"><span class="ico">🐢</span><b>ウミガメ館</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:30まで</span></div>
-<div class="node" data-s="2"><span class="ico">🌊</span><b>マナティ館</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:30まで</span></div>
+    <div class="node" data-s="1" style="position:relative"><svg class="maru" data-s="5" viewBox="0 0 380 240" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M150 12 C290 -6 376 48 374 122 C372 200 282 234 184 232 C80 230 6 192 8 118 C10 52 80 14 214 8"/></svg><span class="ico">🐬</span><b>オキちゃん劇場<br>イルカショー</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:00〜</span></div>
+<div class="node" data-s="2" style="position:relative"><svg class="maru" data-s="5" viewBox="0 0 380 240" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" style="transition-delay:0.5s" d="M150 12 C290 -6 376 48 374 122 C372 200 282 234 184 232 C80 230 6 192 8 118 C10 52 80 14 214 8"/></svg><span class="ico">🐢</span><b>ウミガメ館</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:30まで</span></div>
+<div class="node" data-s="2" style="position:relative"><svg class="maru" data-s="5" viewBox="0 0 380 240" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" style="transition-delay:1.0s" d="M150 12 C290 -6 376 48 374 122 C372 200 282 234 184 232 C80 230 6 192 8 118 C10 52 80 14 214 8"/></svg><span class="ico">🌊</span><b>マナティ館</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:30まで</span></div>
 <div class="node" data-s="3"><span class="ico">🐋</span><b>美ら海水族館</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:30最終入館</span></div>
 <div class="node" data-s="3"><span class="ico">🌺</span><b>熱帯ドリームセンター</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:30まで</span></div>
 <div class="node hot" data-s="4"><span class="ico">🌅</span><b>サンセット</b><span style="font-size:34px;font-weight:900;color:#ffd35c;margin-top:4px">17:57ごろ</span></div>
+  </div>
+</section>
+
+<section class="slide dark" data-notes="3日目の、歩いて帰る人の例です。時間は例です。エメラルドビーチを散策します。そのあと、ウミガメ館と、マナティ館。17時からは、イルカショーです。サンセットが近くなったら、海洋博公園の中を、南ゲートへ向かいます。南ゲートは18時に閉まるので、17時55分までに通ります。18時10分に、ホテル到着です。">
+  <h2>3日目<span style="font-size:30px;color:#ffd35c">　<span class="walker">🚶</span> 歩いて帰る人の例（時間は例です）</span></h2>
+  <div class="flow" style="margin-top:4px">
+    <div class="node" data-s="1" style="padding:14px 8px"><span class="ico" style="font-size:44px;margin-bottom:2px">🏖</span><b style="font-size:29px">エメラルドビーチ<br>海洋博公園</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">16:00ごろ</span></div>
+    <div class="arr" data-s="2">▶</div>
+    <div class="node" data-s="2" style="padding:14px 8px"><span class="ico" style="font-size:44px;margin-bottom:2px">🐢</span><b style="font-size:29px">ウミガメ館<br>マナティ館</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">16:45ごろ</span></div>
+    <div class="arr" data-s="3">▶</div>
+    <div class="node" data-s="3" style="padding:14px 8px"><span class="ico" style="font-size:44px;margin-bottom:2px">🐬</span><b style="font-size:29px">オキちゃん劇場<br>イルカショー</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:00〜</span></div>
+  </div>
+  <p data-s="4" style="margin:2px 0;text-align:center;font-size:30px;line-height:1.2;color:#ff9f43">▼</p>
+  <div class="flow">
+    <div class="node hot" data-s="4" style="padding:14px 8px"><span class="ico" style="font-size:44px;margin-bottom:2px">🌅</span><b style="font-size:29px">サンセット間近<br>公園を歩いてホテルへ</b><span style="font-size:34px;font-weight:900;color:#ffd35c;margin-top:4px">17:30ごろ</span></div>
+    <div class="arr" data-s="5">▶</div>
+    <div class="node" data-s="5" style="padding:14px 8px"><span class="ico" style="font-size:44px;margin-bottom:2px">🚪</span><b style="font-size:29px">南ゲート<br>（18:00に閉まる）</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">17:55までに</span></div>
+    <div class="arr" data-s="6">▶</div>
+    <div class="node" data-s="6" style="padding:14px 8px"><span class="ico" style="font-size:44px;margin-bottom:2px">🏨</span><b style="font-size:29px">ホテル<br>到着</b><span style="font-size:34px;font-weight:900;color:var(--sun);margin-top:4px">18:10</span></div>
   </div>
 </section>
 
